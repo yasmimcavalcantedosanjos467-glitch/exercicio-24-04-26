@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+form {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 320px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: aparecer 0.4s ease;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+input, button {
+  width: 100%;
+  margin: 6px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+button[type="submit"] {
+  background: #667eea;
+  color: white;
+  cursor: pointer;
+}
+
+#limpar {
+  background: #e53e3e;
+  color: white;
+  cursor: pointer;
+}
+
+#resultado {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+}
+
+ul {
+  margin-top: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  background: #f7f7f7;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+}
+
+.erro { color: #e53e3e; }
+.menor { color: #dd6b20; }
+.maior { color: #38a169; }
